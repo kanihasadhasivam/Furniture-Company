@@ -1,0 +1,403 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+	margin: 0px;
+	padding: 0px;
+}
+.navbar{
+	margin: 5px;
+	background-color: whitesmoke;
+	height: 50px;
+	width: 100%;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+}
+.logo{
+	font-size: 25px;
+	font-family: Playfair Display;
+	color:#C45F4D;
+	text-shadow: 1px 1px 2px black;
+
+}
+.navlink a{
+	text-decoration: none;
+	font-size: 18px;
+	color: #C45F4D;
+	
+	text-shadow: 1px 1px 0px black;
+}
+.navlink{
+	display: flex;
+	gap: 60px;
+}
+.icon{
+	display: flex;
+	gap: 40px;
+	font-size: 18px;
+	color: #C45F4D;
+	text-shadow: 1px 1px 0px black;
+}
+
+@media (max-width: 734px){
+	.navlink{
+		display: none;
+	}
+}
+
+@media (max-width: 484px){
+	.icon{
+		font-size: 16px;
+		display: flex;
+		gap: 20px;
+	}
+}
+
+.image{
+	background-image: url("furniture.jpeg");
+	height: 40rem;
+	background-repeat: no-repeat;
+	background-size: cover;
+	width: 100%;
+	margin: 5px;
+	background-position: center;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.arrival{
+	height: 300px;
+	background-color: #E8DEB7;
+	width: 20rem;
+	line-height: 40px;
+	position: relative;
+	padding: 1%;
+	position: absolute;
+	left: 55%;
+}
+.arrival h4{
+	color: #856725;
+}
+.arrival h1{
+	color: #9D8634;
+	font-family: EB Garamond;
+	text-shadow: 1px 1px 0px black;
+}
+.arrival button{
+	padding: 10px 15px;
+	border: none;
+	background-color: #8C7543;
+	color:whitesmoke;
+}
+
+@media (max-width:745px){
+	.arrival{
+		display: flex;
+		flex-direction: column;
+		width: 10rem;
+		height: 500px;
+
+	}
+	.arrival p{
+		line-height: 25px;
+		margin-top: 50px;
+	}
+	.arrival button{
+		margin-top: 50px;
+	}
+}
+
+.range{
+	height: 50rem;
+	width: 100%;
+	margin: 5px;
+}
+.imagee{
+	display: flex;
+	width: auto;
+	justify-content: center;
+	align-items: center;
+	padding-top: 80px;
+	gap: 80px;
+}
+
+.range h1{
+	display: flex;
+	justify-content: center;
+	padding-top: 50px;
+	font-family: Montserrat;
+	font-size: 40px;
+}
+.range .para{
+	display: flex;
+	justify-content: center;
+	line-height: 70px;
+	word-spacing: 10px;
+	font-size: 20px;
+}
+.imagee p{
+	display: flex;
+	justify-content: center;
+	padding-top: 50px;
+	font-size: 30px;
+	font-family: Montserrat;
+}
+.imagee .dining img{
+	border-radius: 50px;
+}
+.imagee .living img{
+	border-radius: 50px;
+}
+.imagee .bed img{
+	border-radius: 50px;
+}
+@media(max-width: 1067px){
+	.imagee{
+		display: grid;
+		grid-template-columns: repeat(2, 250px);
+		gap: 200px;
+	}
+	.bed{
+		grid-column-end: ;
+		grid-column-start: ;
+	}
+	.range h1{
+		margin: 50px;
+	}
+	.para{
+		margin: 50px;
+	}
+
+}
+@media (max-width: 941px){
+	.imagee{
+		display: grid;
+		grid-template-columns: repeat(1, 250px);
+		gap: 100px;
+	}
+}
+.products{
+	height: 50rem;
+	margin: 5px;
+	position: relative;
+}
+.products h1{
+	display: flex;
+	justify-content: center;
+	padding-top: 50px;
+}
+.pro{
+	display: flex;
+	gap: 100px;
+	justify-content: center;
+	padding-top: 130px;
+	position: relative;
+}
+.pro .rou3 span{
+	background-color: #B85353;
+	border-radius: 50%;
+	padding: 10px;
+	position: absolute;
+	top: 10px;
+	right: 10px;
+}
+.pro .syl .rou3{
+	position: relative;
+}
+.pro .syl1{
+	height: 100px;
+	padding: 10px;
+	line-height: 30px;
+	background-color: #B5B3B3;
+}
+.pro .syl1 h5{
+	font-size: 25px;
+	color: #1F1D1D;
+}
+.pro .syl1 p{
+	color: #4A4646;
+}
+.pro .syl .syl1 del{
+	margin-left: 50px;
+	color: #4A4646;
+	font-size: 13px;
+}
+.pro .lev1{
+	background-color: #B5B3B3;
+}
+.pro .lev1{
+	height: 100px;
+	padding: 10px;
+	line-height: 30px;
+}
+.pro .lev1 h5{
+	font-size: 25px;
+	color: #1F1D1D;
+}
+.pro .lev1 p{
+	color: #4A4646;
+}
+
+.pro .lol1{
+	background-color: #B5B3B3;
+}
+.pro .rou2 span{
+	background-color: #B85353;
+	border-radius: 50%;
+	padding: 10px;
+	position: absolute;
+	top: 10px;
+	right: 10px;
+}
+.pro .rou2{
+	position: relative;
+}
+.pro .lol1{
+	height: 100px;
+	padding: 10px;
+	line-height: 30px;
+}
+.pro .lol1 h5{
+	font-size: 25px;
+	color: #1F1D1D;
+}
+.pro .lol1 p{
+	color: #4A4646;
+}
+.pro .lol .lol1 del{
+	margin-left: 50px;
+	color: #4A4646;
+	font-size: 13px;
+}
+.pro .res1{
+	background-color: #B5B3B3;
+}
+.pro .rou1 span{
+	background-color: #78946F;
+	border-radius: 50%;
+	padding: 10px;
+	position: absolute;
+	top: 10px;
+	right: 10px;
+}
+.pro .rou1{
+	position: relative;
+}
+.pro .res1{
+	height: 100px;
+	padding: 10px;
+	line-height: 30px;
+}
+.pro .res1 h5{
+	color: #1F1D1D;
+	font-size: 25px;
+}
+.pro .res1 p{
+	color: #4A4646;
+}
+.pro .res .res1 del{
+	margin-left: 50px;
+	color: #4A4646;
+	font-size: 13px;
+}
+@media(max-width: 1325px){
+	.pro{
+		display: grid;
+		grid-template-columns: repeat(2, 250px);
+	}
+}
+@media (max-width: 1067px){
+	.pro{
+		display: grid;
+		grid-template-columns: repeat(1, 250px);
+		gap: 100px;
+	}
+	.products{
+		margin-top: 80rem;
+	}
+	.products h1{
+		font-size: 55px;
+		margin-top: 50px;
+		color: #B06151;
+		text-shadow: 2px 1px 1px black;
+	}
+}
+@media(max-width: 1065px){
+	.products{
+		margin-top: 50rem;
+	}
+}
+@media (max-width: 942px){
+	.products{
+		margin-top: 90rem;
+	}
+}
+.last{
+	background-color: #918E8D;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	justify-content: space-around;
+	line-height: 30px;
+}
+.last .furino{
+	margin-top: 50px;
+}
+.last .menu{
+	margin-top: 20px;
+}
+.last .Acc{
+	margin-bottom: 10px;
+}
+.last .stay{
+	margin-bottom: 38px;
+}
+.last .update{
+	margin-bottom: 48px;
+}
+
+.last .update input{
+	padding: 8px 10px;
+	border-radius: 5px;
+	margin-top: 40px;
+}
+
+.last .update button{
+	padding: 8px;
+	background-color: #D14B1F;
+	border: none;
+}
+.last .update button i{
+	font-size: 20px;
+}
+@media(max-width: 1325px){
+	.last{
+		display: grid;
+		grid-template-columns: repeat(3, 250px);
+		gap: 20px;
+	}
+	.last{
+		margin-top: 30rem;
+	}
+}
+
+@media(max-width: 1068px){
+	.last{
+		margin-top: 100rem;
+	}
+}
+@media (max-width: 873px){
+	.last{
+		display: grid;
+		grid-template-columns: repeat(2, 250px);
+	}
+}
+@media(max-width: 624px){
+	.last{
+		display: flex;
+		flex-direction: column;
+	}
+}
